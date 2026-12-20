@@ -1,4 +1,4 @@
-
+/*
 class Solution 
 {
     public int searchInsert(int[] nums, int target) 
@@ -26,7 +26,7 @@ class Solution
     }
 }
 
-/*
+*/
 class Solution {
     public int searchInsert(int[] nums, int target) {
 
@@ -51,5 +51,3 @@ class Solution {
         return left;
     }
 }
-
-*/
