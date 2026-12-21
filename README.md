@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Pavan-G63/LeetCode-Problems/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Pavan-G63/LeetCode-Problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Pavan-G63/LeetCode-Problems/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/Pavan-G63/LeetCode-Problems/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/Pavan-G63/LeetCode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [1480-running-sum-of-1d-array](https://github.com/Pavan-G63/LeetCode-Problems/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Pavan-G63/LeetCode-Problems/tree/master/1672-richest-customer-wealth) |
